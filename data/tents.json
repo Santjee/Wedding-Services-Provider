@@ -1,0 +1,4 @@
+[
+  { "id": "tent-1", "name": "Royal Garden Tent", "category": "Outdoor tent", "price": 95000, "city": "Jaipur" },
+  { "id": "tent-2", "name": "Canopy Celebration Venue", "category": "Canopy", "price": 72000, "city": "Delhi" }
+]

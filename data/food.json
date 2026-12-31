@@ -1,0 +1,4 @@
+[
+  { "id": "food-1", "name": "Royal Indian Catering", "category": "Catering", "price": 850, "city": "Delhi" },
+  { "id": "food-2", "name": "Wedding Live Kitchen", "category": "Live stations", "price": 1100, "city": "Jaipur" }
+]

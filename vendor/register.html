@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provider Registration | WeddingConnect</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Provider registration navigation">
+      <a class="navbar-brand brand" href="../index.html" aria-label="WeddingConnect home">
+        <span class="brand-mark">W</span>
+        <span>Wedding<span>Connect</span></span>
+      </a>
+      <a class="nav-link" href="../register.html">Back to account choices</a>
+    </nav>
+  </header>
+  <main class="page-shell">
+    <div class="container">
+      <div class="registration-panel">
+        <p class="eyebrow">Wedding service provider</p>
+        <h1>Create your provider profile</h1>
+        <p class="text-secondary mb-4">Share your business details to get started. This demo saves your profile in this browser only.</p>
+        <form id="providerRegistration">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label" for="providerName">Your name</label>
+              <input class="form-control" id="providerName" name="name" autocomplete="name" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="businessName">Business name</label>
+              <input class="form-control" id="businessName" name="businessName" autocomplete="organization" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="providerEmail">Email address</label>
+              <input class="form-control" id="providerEmail" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="providerPhone">Phone number</label>
+              <input class="form-control" id="providerPhone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <fieldset class="col-12 service-options">
+              <legend class="form-label">Services you provide <span class="text-secondary">(select all that apply)</span></legend>
+              <div class="row g-2">
+                <div class="col-sm-6 col-lg-4">
+                  <label class="service-option"><input type="checkbox" name="services" value="vehicles"><span>Wedding vehicles</span></label>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                  <label class="service-option"><input type="checkbox" name="services" value="venues"><span>Venues and tents</span></label>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                  <label class="service-option"><input type="checkbox" name="services" value="decor"><span>Stages and decor</span></label>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                  <label class="service-option"><input type="checkbox" name="services" value="catering"><span>Food and catering</span></label>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                  <label class="service-option"><input type="checkbox" name="services" value="dresses"><span>Wedding dresses</span></label>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                  <label class="service-option"><input type="checkbox" name="services" value="other"><span>Other wedding service</span></label>
+                </div>
+              </div>
+            </fieldset>
+            <div class="col-md-6">
+              <label class="form-label" for="providerCity">City or service area</label>
+              <input class="form-control" id="providerCity" name="city" autocomplete="address-level2" required>
+            </div>
+          </div>
+          <button class="btn btn-primary mt-4" type="submit">Create provider profile</button>
+        </form>
+        <p class="registration-message mt-3" id="registrationMessage" role="status" aria-live="polite"></p>
+        <a class="btn btn-outline-success mt-2" id="loginFallback" href="../login.html" hidden>Continue to login</a>
+      </div>
+    </div>
+  </main>
+  <script src="../js/storage.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/provider-register.js"></script>
+</body>
+</html>

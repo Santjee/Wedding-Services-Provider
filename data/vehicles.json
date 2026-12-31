@@ -1,0 +1,5 @@
+[
+  { "id": "vehicle-1", "name": "Classic Royal Car", "category": "Vintage car", "price": 18000, "city": "Jaipur" },
+  { "id": "vehicle-2", "name": "Luxury Wedding Sedan", "category": "Luxury car", "price": 22000, "city": "Delhi" },
+  { "id": "vehicle-3", "name": "Guest Shuttle Bus", "category": "Guest transport", "price": 16000, "city": "Mumbai" }
+]

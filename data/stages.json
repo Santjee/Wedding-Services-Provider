@@ -1,0 +1,4 @@
+[
+  { "id": "stage-1", "name": "Floral Mandap Setup", "category": "Mandap", "price": 120000, "city": "Jaipur" },
+  { "id": "stage-2", "name": "Grand Reception Stage", "category": "Reception stage", "price": 150000, "city": "Mumbai" }
+]

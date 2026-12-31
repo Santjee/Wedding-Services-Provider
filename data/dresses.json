@@ -1,0 +1,4 @@
+[
+  { "id": "dress-1", "name": "Ivory Bridal Lehenga", "category": "Bridal", "price": 85000, "city": "Mumbai" },
+  { "id": "dress-2", "name": "Emerald Groom Sherwani", "category": "Groom", "price": 32000, "city": "Delhi" }
+]

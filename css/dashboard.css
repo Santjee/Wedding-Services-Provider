@@ -1,0 +1,16 @@
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  min-height: calc(100vh - 82px);
+}
+
+.dashboard-sidebar {
+  padding: 24px;
+  border-right: 1px solid var(--border);
+  background: var(--paper);
+}
+
+.dashboard-content {
+  padding: 32px;
+  background: var(--cream);
+}
